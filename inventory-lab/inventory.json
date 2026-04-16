@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1772416748,
+        "nama": "laptop",
+        "foto": "https:\/\/laptopmedia.com\/wp-content\/uploads\/2022\/08\/3-22.jpg",
+        "kategori": "PC",
+        "kondisi": "Rusak"
+    },
+    {
+        "id": 1772416818,
+        "nama": "pc nadir",
+        "foto": "https:\/\/cdn.mos.cms.futurecdn.net\/U5Fdom8yDwVcEivFjiqajF-1200-80.jpg",
+        "kategori": "PC",
+        "kondisi": "Baik"
+    },
+    {
+        "id": 1772416993,
+        "nama": "networking nadir",
+        "foto": "https:\/\/thumbs.dreamstime.com\/z\/computer-network-connected-to-server-d-rendering-global-internet-communication-concept-120067531.jpg",
+        "kategori": "PC",
+        "kondisi": "Baik"
+    },
+    {
+        "id": 1772424392,
+        "nama": "nadir gaming",
+        "foto": "https:\/\/helios-i.mashable.com\/imagery\/articles\/045YxP0zA7YBhSKRPbCDG2x\/images-5.fill.size_2000x1125.v1704162492.jpg",
+        "kategori": "PC",
+        "kondisi": "Rusak"
+    }
+]
